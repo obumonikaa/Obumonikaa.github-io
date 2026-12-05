@@ -266,3 +266,125 @@ footer p {
     font-size: 24px;
     cursor: pointer;
 }
+
+/* ===== EDUCATION SECTION ===== */
+
+.education-section,
+.internship-section,
+.certifications-section,
+.achievements-section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.education-section h2,
+.internship-section h2,
+.certifications-section h2,
+.achievements-section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+.section-subtitle {
+    color: #777;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+.education-container,
+.internship-container,
+.certifications-container,
+.achievements-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.education-card,
+.internship-card,
+.certification-card,
+.achievement-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 650px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: left;
+    transition: 0.3s ease;
+    border: 1px solid #e5e7eb;
+}
+
+.education-card:hover,
+.internship-card:hover,
+.certification-card:hover,
+.achievement-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(37,99,235,0.15);
+}
+
+.education-card h3,
+.internship-card h3,
+.certification-card h3,
+.achievement-card h3 {
+    color: #1d4ed8;
+    margin-bottom: 12px;
+}
+
+.education-card h4,
+.internship-card h4 {
+    color: #333;
+    margin: 10px 0;
+}
+
+.education-score,
+.internship-badge,
+.certification-card span {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.internship-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.internship-skills span {
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .education-section,
+    .internship-section,
+    .certifications-section,
+    .achievements-section {
+        padding: 45px 5%;
+    }
+
+    .education-section h2,
+    .internship-section h2,
+    .certifications-section h2,
+    .achievements-section h2 {
+        font-size: 26px;
+    }
+
+    .education-card,
+    .internship-card,
+    .certification-card,
+    .achievement-card {
+        padding: 22px;
+    }
+}
