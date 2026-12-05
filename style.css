@@ -459,4 +459,26 @@ nav h2 {
     color: #ffd700;
 }
 
+/* RESUME DOWNLOAD BUTTON */
+
+.resume-btn {
+    display: inline-block;
+    background: #ffd700;
+    color: #000;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px 0;
+    transition: 0.3s ease;
+}
+
+.resume-btn:hover {
+    background: #ffffff;
+    color: #000;
+    transform: translateY(-3px);
+}
+
+
+
 
